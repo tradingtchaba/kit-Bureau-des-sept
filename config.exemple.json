@@ -1,0 +1,7 @@
+{
+ "marches": ["BTC-USD"],
+ "style": "intraday",
+ "risque_par_trade_pct": 0.5,
+ "plans_par_jour_max": 2,
+ "note": "Symboles Yahoo Finance : BTC-USD bitcoin, ETH-USD ethereum, SOL-USD solana, GC=F or, NQ=F Nasdaq 100, ^FCHI CAC 40, EURUSD=X euro / dollar"
+}
